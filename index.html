@@ -1,2 +1,32 @@
-<h1>HALO WOM</h1>
-<p>Portal berhasil!</p>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portal Marketing WOM</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#f4f6f8;color:#222}
+header{background:#0b5ed7;color:#fff;padding:20px;text-align:center}
+nav{display:flex;gap:10px;justify-content:center;background:#fff;padding:12px;flex-wrap:wrap}
+nav a{background:#eef4ff;color:#0b5ed7;padding:10px 16px;border-radius:20px;text-decoration:none;font-weight:bold}
+.wrap{max-width:900px;margin:auto;padding:16px}
+.card{background:#fff;border-radius:14px;padding:18px;margin-bottom:16px}
+.card h2{margin-bottom:8px;color:#0b5ed7}
+.btn{display:inline-block;background:#0b5ed7;color:#fff;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:bold;margin-top:10px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.box{background:#f0f4ff;border-radius:12px;padding:20px;text-align:center;font-weight:bold}
+input,textarea{width:100%;padding:12px;margin-top:10px;border:1px solid #ddd;border-radius:10px}
+</style>
+</head>
+<body>
+<header><h1>Portal Marketing WOM</h1><p>Galeri • Promo • Data Marketing</p></header>
+<nav><a href="#beranda">Beranda</a><a href="#galeri">Galeri</a><a href="#promo">Promo</a><a href="#data">Data Sheet</a></nav>
+<div class="wrap">
+<div class="card" id="beranda"><h2>Selamat Datang</h2><p>Portal resmi untuk tim marketing. Lihat galeri, promo terbaru, dan input data lewat Google Sheet.</p></div>
+<div class="card" id="galeri"><h2>Galeri</h2><p>Upload foto kegiatan marketing di sini.</p><div class="grid"><div class="box">Foto 1</div><div class="box">Foto 2</div><div class="box">Foto 3</div><div class="box">Foto 4</div></div><input type="file" accept="image/*"></div>
+<div class="card" id="promo"><h2>Promo Terbaru</h2><p>• Promo Cicilan Ringan<br>• Promo DP Murah<br>• Promo Cashback</p></div>
+<div class="card" id="data"><h2>Data Google Sheet</h2><p>Klik tombol untuk buka / isi data marketing.</p><a class="btn" href="https://docs.google.com/spreadsheets" target="_blank">Buka Google Sheet</a><textarea rows="3" placeholder="Tulis catatan marketing..."></textarea></div>
+</div>
+</body>
+</html>
